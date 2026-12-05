@@ -21,6 +21,7 @@ The facts on each page were re-derived or recomputed when the page was written (
 | Left to Solve id | Topic | What the page contains |
 |---|---|---|
 | [`mo-289614`](mo-289614.md) | prime factors of n − p_i | proof that the formal statement implies the strong Goldbach conjecture |
+| [`mo-234062`](mo-234062.md) | regular N-gon from constant power sums of distances | identification with the Nikolov–Rafailov conjecture (2012); proof for N ≤ 3; local rigidity; a reduction to one inequality, checked for N ≤ 6 |
 | [`mo-275191`](mo-275191.md) | ω(n) in [x, x + (log x)^k] | elementary bound ω ≤ (1/(k+1) + o(1)) log x / log log x; why ε → 0 is out of reach |
 | [`oeis-a350768`](oeis-a350768.md) | values occur finitely often | exact front facts (count records, prime gate), a reduction to q_k → ∞, data to 1e8 |
 | [`oeis-a354971`](oeis-a354971.md) | every positive integer appears | unboundedness, the coverage reformulation, data to 1e9 |
@@ -42,7 +43,7 @@ The facts on each page were re-derived or recomputed when the page was written (
 
 `programs/` contains small C and Python programs (no binaries); each file header explains its use.
 - C: `cc -O2 -o a350768 a350768.c`.
-- Python: needs sympy. `python3 programs/a088983_search.py 120` runs the search below 10^120 (about 20 s), with argument 200 below 10^200 (about 5 min); without
+- Python: needs sympy (the `mo234062_*` programs need numpy, and `mo234062_reform.py` also sympy). `python3 programs/a088983_search.py 120` runs the search below 10^120 (about 20 s), with argument 200 below 10^200 (about 5 min); without
   an argument the bound is 10^400 and the run is much longer.
 
 ## License
